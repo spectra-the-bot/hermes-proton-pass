@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editors / OS
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Local backups created by install.py
+*.pp-bak
+
+# Never commit secrets or sessions
+.env
+*.pat
+proton-pass-session/
+proton_pass_cache.json
